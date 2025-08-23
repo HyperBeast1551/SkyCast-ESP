@@ -67,3 +67,8 @@ It reads **Temperature & Humidity (DHT11 Sensor)** and displays the values on bo
 ## 📸 LCD Preview
 - Displays **Temperature (°C)** and **Humidity (%)**  
 - Updates in real-time  
+
+---
+
+## 📄 License
+This project is licensed under the **MIT License** – see the [LICENSE](LICENSE) file for details.  
